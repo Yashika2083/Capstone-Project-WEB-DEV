@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayFlex - Smart Payments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">PayFlex</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">Get Started</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">WELCOME TO PAYFLEX</p>
+                <h1>Smart Payments.<br>Simplified.</h1>
+                <p>
+                    Manage your business payments easily.
+                    Enjoy secure transactions and smarter
+                    financial management with PayFlex.
+                </p>
+                <a href="#pricing" class="primary-btn">Start Free Trial</a>
+                <a href="#features" class="secondary-btn">See Features</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero-payment.svg" alt="PayFlex digital payment illustration">
+            </div>
+        </section>
+
+        <!-- Payment Methods -->
+        <section class="payments">
+            <h2>Trusted Payment Methods</h2>
+            <div class="payment-list">
+                <span>VISA</span>
+                <span>Mastercard</span>
+                <span>PayPal</span>
+                <span>UPI</span>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features section" id="features">
+            <p class="tagline">OUR FEATURES</p>
+            <h2>Powerful Features for Modern Businesses</h2>
+
+            <div class="card-container">
+                <article class="feature-card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Secure Transactions</h3>
+                    <p>Keep your payments and financial information safe.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon">🔗</div>
+                    <h3>API Integration</h3>
+                    <p>Connect your business tools with payment services.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon">📱</div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Access your payment interface on different devices.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how section" id="how-it-works">
+            <p class="tagline">SIMPLE PROCESS</p>
+            <h2>How It Works</h2>
+
+            <div class="card-container">
+                <article class="step-card">
+                    <div class="card-icon">👤</div>
+                    <h3>1. Sign Up</h3>
+                    <p>Create your PayFlex account.</p>
+                </article>
+
+                <article class="step-card">
+                    <div class="card-icon">🏦</div>
+                    <h3>2. Connect Accounts</h3>
+                    <p>Connect your payment account.</p>
+                </article>
+
+                <article class="step-card">
+                    <div class="card-icon">💳</div>
+                    <h3>3. Start Transacting</h3>
+                    <p>Manage your payments easily.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Analytics -->
+        <section class="analytics section">
+            <div class="analytics-content">
+                <p class="tagline">SMART ANALYTICS</p>
+                <h2>Manage Your Business Payments</h2>
+                <p>
+                    View transaction summaries, monitor payment
+                    activity and understand your business finances
+                    through a simple dashboard interface.
+                </p>
+                <a href="#contact" class="primary-btn">Learn More</a>
+            </div>
+
+            <div class="dashboard">
+                <h3>Payment Overview</h3>
+                <p>Total Transactions</p>
+                <h2>1,250</h2>
+                <div class="stats">
+                    <div>Successful<br><strong>1,180</strong></div>
+                    <div>Pending<br><strong>50</strong></div>
+                    <div>Failed<br><strong>20</strong></div>
+                </div>
+                <p class="dashboard-note">Sample demonstration data</p>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing section" id="pricing">
+            <p class="tagline">OUR PLANS</p>
+            <h2>Simple, Transparent Pricing</h2>
+
+            <div class="card-container">
+                <article class="price-card">
+                    <h3>Basic</h3>
+                    <h2>Free</h2>
+                    <p>For individuals and beginners</p>
+                    <ul>
+                        <li>Basic Payment Interface</li>
+                        <li>Transaction Overview</li>
+                        <li>Email Support</li>
+                    </ul>
+                    <a href="#contact" class="secondary-btn">Choose Plan</a>
+                </article>
+
+                <article class="price-card popular">
+                    <span class="popular-label">POPULAR</span>
+                    <h3>Pro</h3>
+                    <h2>₹499 <small>/month</small></h2>
+                    <p>For growing businesses</p>
+                    <ul>
+                        <li>Advanced Dashboard UI</li>
+                        <li>Detailed Analytics</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="primary-btn">Choose Plan</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact section" id="contact">
+            <p class="tagline">GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+
+            <form class="contact-form">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="primary-btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>PayFlex</h2>
+        <p>Smart Payments. Simplified.</p>
+        <p>Home | Features | Pricing | Contact</p>
+        <p>© 2026 PayFlex. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
